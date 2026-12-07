@@ -323,3 +323,11 @@ h1,h2{letter-spacing:-.02em}
 .card.cheio{color:#fff}
 .hero h1{font-size:clamp(44px,6.2vw,88px);line-height:.98}
 .hero .lead{margin-top:22px}
+
+.mini-num{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.mini-num span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:8px 12px;font-weight:600;font-size:13px}
+.mini-num b{color:var(--verde);font-weight:900;font-size:15px}
+.chips-destinos{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.chips-destinos a{text-decoration:none;font-weight:800;font-size:15px;background:#fff;border:2px solid var(--swan);border-bottom-width:4px;border-radius:14px;padding:10px 16px;color:var(--navy)}
+.chips-destinos a:hover{border-color:var(--verde)}
+@media(max-width:700px){.mini-num span{font-size:11px;padding:6px 9px}.mini-num b{font-size:13px}}
