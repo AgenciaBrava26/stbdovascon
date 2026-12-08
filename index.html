@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=2">
+<style>.rede-tit{font-weight:900;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);margin:26px 0 12px}a.reel{color:inherit;display:block;transition:transform .2s}a.reel:hover{transform:translateY(-4px)}.reel p{font-weight:800}.perfis{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}</style>
 </head>
 <body>
 
@@ -24,7 +25,7 @@
     <div class="menu" id="menu">
       <a href="#porque">Por que juntos</a>
       <a href="#jornada">A jornada</a>
-      <a href="#quiz">Destinos</a>
+      <a href="#emacao">Em ação</a>
       <a href="#agora">Ideias pra agora</a>
       <a class="btn verde" href="#contato">Bora conversar</a>
     </div>
@@ -40,7 +41,7 @@
       <p class="lead">O Vascon, o poliglota do Rio, faz intercâmbio em quatro destinos em 2027 e mostra cada passo para a comunidade dele, com a STB como ponte entre o sonho e o embarque.</p>
       <div class="ctas">
         <a class="btn branco" href="#jornada">Ver a jornada</a>
-        <a class="btn contorno" href="#quiz">Os destinos</a>
+        <a class="btn contorno" href="#emacao">Ver ele em ação</a>
       </div>
       <div class="mini-num"><span><b>844 mil</b> seguidores</span><span><b>7,8 mi</b> views/mês</span><span><b>6</b> idiomas</span></div>
       <p class="para" id="para"></p>
@@ -93,26 +94,29 @@
   </div>
 </section>
 
-<section class="fundo-polar" id="quiz">
-  <div class="wrap" style="text-align:center">
-    <p class="selo" style="justify-content:center">Os destinos</p>
-    <h2 style="margin:0 auto 30px">Quatro destinos. <span class="mark">Qual é a sua cara?</span></h2>
-    <div class="licao reveal" style="text-align:left">
-      <div class="barra"><i id="barra"></i></div>
-      <div id="quizPerg">
-        <p class="pergunta" id="pergunta"></p>
-        <div class="ops" id="ops"></div>
-      </div>
-      <div class="quiz-res" id="res">
-        <p class="pergunta">Seu destino é…</p>
-        <div class="destino-res"><span class="bd" id="resBand"></span><div><h3 id="resNome"></h3><p id="resTexto" style="color:var(--cinza);font-weight:600"></p></div></div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn verde" id="resLink" target="_blank" rel="noopener">Ver o projeto</a><button class="btn" type="button" id="denovo">Refazer</button></div>
-      </div>
+<section class="fundo-polar" id="emacao">
+  <div class="wrap">
+    <p class="selo">O Vascon em ação</p>
+    <h2>Ele já puxa papo com o mundo <span class="mark">todo dia.</span></h2>
+    <p class="lead" style="margin-bottom:10px">É esse olhar que vai para Londres, França, Alemanha e Itália em 2027. Toque para assistir.</p>
+    <p class="rede-tit">No Instagram</p>
+    <div class="grid g4 deslize">
+      <a href="https://www.instagram.com/reel/DZU0S7_OPKr/" target="_blank" rel="noopener" class="reel reveal"><div class="thumb"><img src="reel-frances-praia.webp" alt="Reel em francês com turistas na praia"><span class="idioma">🇫🇷 Francês</span><span class="views">▶ 810 mil</span></div><p>“Vocês falam francês?”</p></a>
+      <a href="https://www.instagram.com/reel/DYmkHSrOaZr/" target="_blank" rel="noopener" class="reel reveal d1"><div class="thumb"><img src="reel-frances-gringa.webp" alt="Reel com a turista que reconheceu o Vascon"><span class="idioma">🇫🇷 Francês</span><span class="views">▶ 676 mil</span></div><p>A gringa que reconheceu ele</p></a>
+      <a href="https://www.instagram.com/reel/Dd6QaRIRZ6F/" target="_blank" rel="noopener" class="reel reveal d2"><div class="thumb"><img src="reel-ingles-licenca.webp" alt="Reel em inglês na rua"><span class="idioma">🇬🇧 Inglês</span><span class="views">▶ 534 mil</span></div><p>“Com licença, você fala inglês?”</p></a>
+      <a href="https://www.instagram.com/reel/DZNj8vyRUXa/" target="_blank" rel="noopener" class="reel reveal d3"><div class="thumb"><img src="reel-alemaes.webp" alt="Reel com uma família de alemães"><span class="idioma">🇩🇪 Alemão</span><span class="views">▶ 190 mil</span></div><p>Encontrei uma família de alemães</p></a>
     </div>
-    <div class="chips-destinos">
-      <a href="https://londresdovascon.agbrava.com" target="_blank" rel="noopener">🇬🇧 Londres</a><a href="https://francadovascon.agbrava.com" target="_blank" rel="noopener">🇫🇷 França</a><a href="https://alemanhadovascon.agbrava.com" target="_blank" rel="noopener">🇩🇪 Alemanha</a><a href="https://italiadovascon.agbrava.com" target="_blank" rel="noopener">🇮🇹 Itália</a>
+    <p class="rede-tit">No TikTok</p>
+    <div class="grid g4 deslize">
+      <a href="https://www.tiktok.com/@vasconzinho/video/7555230209147014456" target="_blank" rel="noopener" class="reel reveal"><div class="thumb"><img src="tt-lingua-maternal.webp" alt="TikTok na praia"><span class="idioma">TikTok</span><span class="views">▶ 11,6 mi</span></div><p>“É sua língua materna, não?”</p></a>
+      <a href="https://www.tiktok.com/@vasconzinho/video/7416280379084115205" target="_blank" rel="noopener" class="reel reveal d1"><div class="thumb"><img src="tt-albanes.webp" alt="TikTok em albanês"><span class="idioma">TikTok</span><span class="views">▶ 4,6 mi</span></div><p>“Como eu falo ‘te amo’ em albanês?”</p></a>
+      <a href="https://www.tiktok.com/@vasconzinho/video/7520673502215638278" target="_blank" rel="noopener" class="reel reveal d2"><div class="thumb"><img src="tt-nacionalidade.webp" alt="TikTok sobre nacionalidade"><span class="idioma">TikTok</span><span class="views">▶ 3 mi</span></div><p>“Como eu descubro a nacionalidade?”</p></a>
     </div>
-    <p class="small" style="margin-top:12px">4 semanas em cada destino. Datas de 2027 a definir com os parceiros.</p>
+    <div class="perfis">
+      <a class="btn verde" href="https://www.instagram.com/vascon_on/" target="_blank" rel="noopener">Instagram · @vascon_on ↗</a>
+      <a class="btn" href="https://www.tiktok.com/@vasconzinho" target="_blank" rel="noopener">TikTok · @vasconzinho ↗</a>
+    </div>
+    <p class="small" style="margin-top:22px">Os destinos de 2027: 🇬🇧 Londres · 🇫🇷 França · 🇩🇪 Alemanha · 🇮🇹 Itália, 4 semanas em cada.</p>
   </div>
 </section>
 
@@ -176,21 +180,5 @@
 </footer>
 
 <script src="site.js?v=1"></script>
-<script>
-const perguntas=[
- {p:'Seu programa perfeito de fim de tarde é…',o:[['Pub com os amigos da turma','uk'],['Café na calçada, sem pressa','fr'],['Bicicleta e parque','de'],['Jantar longo, com massa','it']]},
- {p:'Na viagem, você não abre mão de…',o:[['Música e show ao vivo','uk'],['Museu e arte','fr'],['Festival e vida noturna','de'],['Comida e praça cheia de gente','it']]},
- {p:'Qual frase você quer falar sem travar?',o:[['“Cheers, mate!”','uk'],['“Je voudrais un croissant”','fr'],['“Ein Bier, bitte!”','de'],['“Andiamo!”','it']]}
-];
-const destinos={uk:['🇬🇧','Vascon em Londres','Inglês, pubs, sotaques e a sala do mundo inteiro.','https://londresdovascon.agbrava.com'],fr:['🇫🇷','Vascon na França','Francês, cafés, museus e a vida sem pressa.','https://francadovascon.agbrava.com'],de:['🇩🇪','Vascon na Alemanha','Alemão, bicicleta, festivais e cidade organizada.','https://alemanhadovascon.agbrava.com'],it:['🇮🇹','Vascon na Itália','Italiano, comida, praça cheia e gente falando com as mãos.','https://italiadovascon.agbrava.com']};
-let q=0,pts={};const ops=document.getElementById('ops'),barra=document.getElementById('barra');
-function monta(){document.getElementById('pergunta').textContent=perguntas[q].p;ops.replaceChildren();barra.style.width=(10+q*30)+'%';
- perguntas[q].o.forEach(([t,k])=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{b.classList.add('certo');[...ops.children].forEach(x=>x.disabled=true);pts[k]=(pts[k]||0)+1;setTimeout(()=>{q++;q<perguntas.length?monta():fim()},450)};ops.appendChild(b)})}
-function fim(){barra.style.width='100%';const k=Object.entries(pts).sort((a,b)=>b[1]-a[1])[0][0];const d=destinos[k];
- document.getElementById('resBand').textContent=d[0];document.getElementById('resNome').textContent=d[1];document.getElementById('resTexto').textContent=d[2];document.getElementById('resLink').href=d[3];
- document.getElementById('quizPerg').style.display='none';document.getElementById('res').classList.add('on');confete()}
-document.getElementById('denovo').onclick=()=>{q=0;pts={};document.getElementById('quizPerg').style.display='';document.getElementById('res').classList.remove('on');monta()};
-monta();
-</script>
 </body>
 </html>
