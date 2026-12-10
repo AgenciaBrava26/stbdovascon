@@ -15,6 +15,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=2">
 <style>.rede-tit{font-weight:900;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);margin:26px 0 12px}a.reel{color:inherit;display:block;transition:transform .2s}a.reel:hover{transform:translateY(-4px)}.reel p{font-weight:800}.perfis{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}</style>
+<style>#emacao{padding-top:56px!important;padding-bottom:56px!important}
+#emacao h2{font-size:clamp(28px,3.4vw,44px)!important}
+.vt-duas{display:grid;grid-template-columns:4fr 3fr;gap:28px}
+.vt-duas .rede-tit{margin:16px 0 10px}
+.vt-duas .grid{grid-template-columns:repeat(4,1fr)!important;gap:12px!important}
+.vt-duas > div:last-child .grid{grid-template-columns:repeat(3,1fr)!important}
+.vt-duas .thumb{aspect-ratio:9/13!important;height:auto!important;max-height:36vh}
+.vt-duas .thumb img{width:100%;height:100%;object-fit:cover}
+.vt-duas .reel p{font-size:13px!important;margin-top:6px!important}
+#emacao .perfis{margin-top:18px!important}
+@media(max-width:800px){.vt-duas{grid-template-columns:1fr;gap:0}.vt-duas .grid{grid-template-columns:repeat(4,44%)!important;overflow-x:auto}.vt-duas > div:last-child .grid{grid-template-columns:repeat(3,44%)!important}.vt-duas .thumb{max-height:none}}
+</style>
 </head>
 <body>
 
@@ -99,19 +111,20 @@
     <p class="selo">O Vascon em ação</p>
     <h2>Ele já puxa papo com o mundo <span class="mark">todo dia.</span></h2>
     <p class="lead" style="margin-bottom:10px">É esse olhar que vai para Londres, França, Alemanha e Itália em 2027. Toque para assistir.</p>
-    <p class="rede-tit">No Instagram</p>
+    <div class="vt-duas"><div><p class="rede-tit">No Instagram</p>
     <div class="grid g4 deslize">
       <a href="https://www.instagram.com/reel/DZU0S7_OPKr/" target="_blank" rel="noopener" class="reel reveal"><div class="thumb"><img src="reel-frances-praia.webp" alt="Reel em francês com turistas na praia"><span class="idioma">🇫🇷 Francês</span><span class="views">▶ 810 mil</span></div><p>“Vocês falam francês?”</p></a>
       <a href="https://www.instagram.com/reel/DYmkHSrOaZr/" target="_blank" rel="noopener" class="reel reveal d1"><div class="thumb"><img src="reel-frances-gringa.webp" alt="Reel com a turista que reconheceu o Vascon"><span class="idioma">🇫🇷 Francês</span><span class="views">▶ 676 mil</span></div><p>A gringa que reconheceu ele</p></a>
       <a href="https://www.instagram.com/reel/Dd6QaRIRZ6F/" target="_blank" rel="noopener" class="reel reveal d2"><div class="thumb"><img src="reel-ingles-licenca.webp" alt="Reel em inglês na rua"><span class="idioma">🇬🇧 Inglês</span><span class="views">▶ 534 mil</span></div><p>“Com licença, você fala inglês?”</p></a>
       <a href="https://www.instagram.com/reel/DZNj8vyRUXa/" target="_blank" rel="noopener" class="reel reveal d3"><div class="thumb"><img src="reel-alemaes.webp" alt="Reel com uma família de alemães"><span class="idioma">🇩🇪 Alemão</span><span class="views">▶ 190 mil</span></div><p>Encontrei uma família de alemães</p></a>
     </div>
-    <p class="rede-tit">No TikTok</p>
+    </div><div><p class="rede-tit">No TikTok</p>
     <div class="grid g4 deslize">
       <a href="https://www.tiktok.com/@vasconzinho/video/7555230209147014456" target="_blank" rel="noopener" class="reel reveal"><div class="thumb"><img src="tt-lingua-maternal.webp" alt="TikTok na praia"><span class="idioma">TikTok</span><span class="views">▶ 11,6 mi</span></div><p>“É sua língua materna, não?”</p></a>
       <a href="https://www.tiktok.com/@vasconzinho/video/7416280379084115205" target="_blank" rel="noopener" class="reel reveal d1"><div class="thumb"><img src="tt-albanes.webp" alt="TikTok em albanês"><span class="idioma">TikTok</span><span class="views">▶ 4,6 mi</span></div><p>“Como eu falo ‘te amo’ em albanês?”</p></a>
       <a href="https://www.tiktok.com/@vasconzinho/video/7520673502215638278" target="_blank" rel="noopener" class="reel reveal d2"><div class="thumb"><img src="tt-nacionalidade.webp" alt="TikTok sobre nacionalidade"><span class="idioma">TikTok</span><span class="views">▶ 3 mi</span></div><p>“Como eu descubro a nacionalidade?”</p></a>
     </div>
+    </div></div>
     <div class="perfis">
       <a class="btn verde" href="https://www.instagram.com/vascon_on/" target="_blank" rel="noopener">Instagram · @vascon_on ↗</a>
       <a class="btn" href="https://www.tiktok.com/@vasconzinho" target="_blank" rel="noopener">TikTok · @vasconzinho ↗</a>
